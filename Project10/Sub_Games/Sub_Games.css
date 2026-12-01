@@ -221,3 +221,14 @@ margin-bottom: 100px;
   
  
 }
+
+.carouseltext1 {
+  color: white;
+  background-color: #1b1b1b;
+  border: 5px solid #444444;
+  text-align: center;
+  margin-left: 150px;
+  margin-right: 150px;
+  padding: 10px;
+  font-size: 30px;
+}

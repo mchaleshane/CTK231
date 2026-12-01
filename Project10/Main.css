@@ -81,6 +81,7 @@ h1 a {
 
    main {
   grid-column: span 12;
+  margin: auto;
   }
 
   .floatimg {
