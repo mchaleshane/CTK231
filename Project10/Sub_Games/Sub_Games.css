@@ -190,7 +190,7 @@ margin-bottom: 100px;
 #myCarousel2 .f-carousel__slide {
   text-align: center;
   background: black;
-  
+  font-family: "Figtree", sans-serif;
  
 }
 
@@ -204,7 +204,7 @@ margin-bottom: 100px;
 #myCarousel3 .f-carousel__slide {
   text-align: center;
   background: black;
-  
+  font-family: "Figtree", sans-serif;
  
 }
 
@@ -218,7 +218,7 @@ margin-bottom: 100px;
 #myCarousel4 .f-carousel__slide {
   text-align: center;
   background: black;
-  
+
  
 }
 
@@ -231,4 +231,9 @@ margin-bottom: 100px;
   margin-right: 150px;
   padding: 10px;
   font-size: 30px;
+}
+
+.CarouselBlurb {
+  font-family: "Figtree", sans-serif;
+
 }
