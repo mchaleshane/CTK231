@@ -172,3 +172,7 @@ header h1 a {
   margin-left: 450px;
 
 }
+
+ header h1 :hover {
+  color: lightgray;
+}

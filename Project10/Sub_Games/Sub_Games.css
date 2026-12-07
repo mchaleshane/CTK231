@@ -237,3 +237,7 @@ margin-bottom: 100px;
   font-family: "Figtree", sans-serif;
 
 }
+
+ header h1 :hover {
+  color: lightgray;
+}
